@@ -1,6 +1,6 @@
 # AireAcondicionado Clima — Landing Page
 
-Landing page responsive de servicios de climatización (instalación, mantención preventiva, carga de gas y reparación de equipos Split y Multisplit), desarrollada con **HTML5 semántico y CSS3 puro** sin dependencias de JavaScript.
+Pagina responsiva de servicios de climatización (instalación, mantención preventiva, carga de gas y reparación de equipos Split y Multisplit), desarrollada con **HTML5 semántico y CSS3 puro** sin dependencias de JavaScript.
 
 ## Demo en vivo
 
