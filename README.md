@@ -5,6 +5,7 @@ Landing page responsive de servicios de climatización (instalación, mantenció
 ## Demo en vivo
 
 - **Sitio web:** `https://ngacitua.github.io/aire-acondicionado-landing/`
+- [Vista previa de la landing page](./preview.png)
 
 ## Características principales
 
