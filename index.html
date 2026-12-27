@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Instalación, mantención y reparación de aire acondicionado Split y Multisplit. Técnicos certificados, ahorro energético y atención rápida en Santiago.">
+  <title>AireAcondicionado Clima | Climatización Eficiente y Confort Térmico</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Enlace de accesibilidad -->
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- 1. HEADER / NAVEGACIÓN (Menú móvil puro con CSS) -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="BrisaPro Clima - Inicio">
+        <svg class="logo__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="currentColor" fill-opacity="0.12"/>
+          <path d="M16 6v20M6 16h20M8.93 8.93l14.14 14.14M23.07 8.93L8.93 23.07" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="16" cy="16" r="3" fill="currentColor"/>
+        </svg>
+        <span class="logo__text">Aire<strong>Acondicionado</strong></span>
+      </a>
+
+      <!-- Control sin JS para menú móvil -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menú de navegación">
+      <label for="menu-toggle" class="menu-btn" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a href="#servicios" class="nav__link">Servicios</a></li>
+          <li><a href="#planes" class="nav__link">Equipos</a></li>
+          <li><a href="#zonas" class="nav__link">Zonas</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+          <li><a href="#cotizar" class="btn btn--primary btn--sm">Cotizar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+
+    <!-- 2. HERO CREATIVO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="badge">Climatización Inverter A++</span>
+          <h1 class="hero__title">Confort térmico todo el año, con hasta <span>40% menos consumo</span></h1>
+          <p class="hero__subtitle">
+            Instalamos, mantenemos y reparamos equipos de aire acondicionado residencial y comercial. Temperatura ideal en minutos, silencio absoluto y garantía real.
+          </p>
+          <div class="hero__actions">
+            <a href="#cotizar" class="btn btn--primary">Solicitar visita técnica</a>
+            <a href="#planes" class="btn btn--outline">Ver capacidades y BTU</a>
+          </div>
+          <div class="hero__meta">
+            <span><strong>+1.200</strong> equipos instalados</span>
+            <span><strong>24/7</strong> soporte en emergencias</span>
+          </div>
+        </div>
+
+        <!-- Elemento visual geométrico y tarjeta flotante en CSS puro -->
+        <div class="hero__visual" aria-hidden="true">
+          <div class="climate-orb"></div>
+          <div class="thermo-card">
+            <div class="thermo-card__header">
+              <span class="status-dot"></span>
+              <span>Modo Eco Inverter</span>
+            </div>
+            <div class="thermo-card__temp">
+              <strong>21°</strong><span>C</span>
+            </div>
+            <div class="thermo-card__stats">
+              <div class="stat-pill">
+                <small>Eficiencia</small>
+                <strong>Clase A++</strong>
+              </div>
+              <div class="stat-pill">
+                <small>Ruido</small>
+                <strong>19 dB</strong>
+              </div>
+            </div>
+            <div class="airflow-lines">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <div class="float-chip float-chip--top">
+            <strong>-40%</strong> luz mensual
+          </div>
+          <div class="float-chip float-chip--bottom">
+            <strong>Gas R32</strong> ecológico
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PROPUESTA DE VALOR RÁPIDA -->
+    <section class="section section--soft" aria-label="Por qué elegirnos">
+      <div class="container">
+        <div class="grid grid--4">
+          <article class="value-card">
+            <div class="value-card__icon" aria-hidden="true">⚡</div>
+            <h3>Respuesta rápida</h3>
+            <p>Diagnóstico y visita técnica en menos de 24 a 48 horas hábiles en toda la RM.</p>
+          </article>
+          <article class="value-card">
+            <div class="value-card__icon" aria-hidden="true">🛡️</div>
+            <h3>Técnicos certificados</h3>
+            <p>Personal acreditado en refrigeración, electricidad y manipulación segura de gases.</p>
+          </article>
+          <article class="value-card">
+            <div class="value-card__icon" aria-hidden="true">✓</div>
+            <h3>Garantía escrita</h3>
+            <p>Respaldo real en mano de obra e instalaciones herméticas sin fugas.</p>
+          </article>
+          <article class="value-card">
+            <div class="value-card__icon" aria-hidden="true">🍃</div>
+            <h3>Bajo consumo</h3>
+            <p>Asesoría exacta de BTU para evitar sobredimensionar tu equipo y tu cuenta eléctrica.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SERVICIOS -->
+    <section id="servicios" class="section">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">Nuestros Servicios</span>
+          <h2>Soluciones completas de climatización</h2>
+          <p>Trabajamos con todas las marcas del mercado en casas, departamentos, oficinas y locales comerciales.</p>
+        </header>
+
+        <div class="grid grid--2">
+          <article class="service-card">
+            <span class="service-card__tag">Residencial y Comercial</span>
+            <h3>Instalación Split y Multisplit</h3>
+            <p>Montaje estético y limpio con soportes antivibración, vacío con bomba profesional, prueba de estanqueidad y canalización prolija.</p>
+            <ul class="check-list">
+              <li>Equipos On/Off e Inverter (R410A / R32)</li>
+              <li>Certificación de instalación sin pérdida de garantía</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-card__tag">Ahorro Energético</span>
+            <h3>Mantención preventiva</h3>
+            <p>Limpieza profunda de filtros, serpentines y turbina con productos biodegradables que eliminan bacterias, ácaros y malos olores.</p>
+            <ul class="check-list">
+              <li>Reduce el consumo eléctrico hasta un 25%</li>
+              <li>Previene goteos de agua y fallas de compresor</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-card__tag">Detección de Fugas</span>
+            <h3>Carga de gas refrigerante</h3>
+            <p>Antes de recargar, localizamos y reparamos el origen de la pérdida mediante presurización con nitrógeno para una solución definitiva.</p>
+            <ul class="check-list">
+              <li>Medición precisa de presión y sobrecalentamiento</li>
+              <li>Gases ecológicos certificados R32 y R410A</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-card__tag">Multimarca</span>
+            <h3>Reparación y diagnóstico</h3>
+            <p>Revisión de placas electrónicas, sensores, capacitores, motores ventiladores y códigos de error en unidades interiores y exteriores.</p>
+            <ul class="check-list">
+              <li>Repuestos originales y alternativos garantizados</li>
+              <li>Informe técnico claro antes de reparar</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CALCULADORA VISUAL / COMPARATIVA DE EQUIPOS (CSS) -->
+    <section id="planes" class="section section--soft">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">Guía Rápida de Capacidad</span>
+          <h2>¿Cuántos BTU necesita tu espacio?</h2>
+          <p>Compara según tus metros cuadrados (altura estándar de 2,4 m) y elige la eficiencia ideal para tu hogar u oficina.</p>
+        </header>
+
+        <div class="table-wrap" role="region" aria-label="Tabla comparativa de capacidades de aire acondicionado" tabindex="0">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Superficie</th>
+                <th>Capacidad recomendada</th>
+                <th>Uso ideal</th>
+                <th>Nivel de ruido aprox.</th>
+                <th>Eficiencia energética</th>
+                <th>Acción</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>12 a 18 m²</strong></td>
+                <td><span class="btu-badge">9.000 BTU</span></td>
+                <td>Dormitorio pequeño / Home Office</td>
+                <td>19 – 24 dB <small>(Muy silencioso)</small></td>
+                <td>
+                  <div class="eff-meter"><span style="width: 92%"></span></div>
+                  <small>Inverter A++</small>
+                </td>
+                <td><a href="#cotizar" class="table-link">Cotizar 9k</a></td>
+              </tr>
+              <tr class="is-highlight">
+                <td><strong>18 a 25 m²</strong></td>
+                <td><span class="btu-badge">12.000 BTU</span></td>
+                <td>Dormitorio principal / Living pequeño</td>
+                <td>21 – 26 dB <small>(Silencioso)</small></td>
+                <td>
+                  <div class="eff-meter"><span style="width: 95%"></span></div>
+                  <small>Inverter A++</small>
+                </td>
+                <td><a href="#cotizar" class="table-link">Cotizar 12k</a></td>
+              </tr>
+              <tr>
+                <td><strong>25 a 38 m²</strong></td>
+                <td><span class="btu-badge">18.000 BTU</span></td>
+                <td>Living-comedor / Oficina mediana</td>
+                <td>26 – 32 dB <small>(Bajo)</small></td>
+                <td>
+                  <div class="eff-meter"><span style="width: 88%"></span></div>
+                  <small>Inverter A+</small>
+                </td>
+                <td><a href="#cotizar" class="table-link">Cotizar 18k</a></td>
+              </tr>
+              <tr>
+                <td><strong>38 a 55 m²</strong></td>
+                <td><span class="btu-badge">24.000 BTU</span></td>
+                <td>Espacios abiertos / Local comercial</td>
+                <td>30 – 38 dB <small>(Moderado)</small></td>
+                <td>
+                  <div class="eff-meter"><span style="width: 84%"></span></div>
+                  <small>Inverter A+</small>
+                </td>
+                <td><a href="#cotizar" class="table-link">Cotizar 24k</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">* Si tu espacio recibe sol directo durante la tarde o tiene grandes ventanales, recomendamos subir un nivel de capacidad.</p>
+      </div>
+    </section>
+
+    <!-- 6. PROCESO EN 4 PASOS -->
+    <section class="section">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow">Cómo Trabajamos</span>
+          <h2>Simple, transparente y sin sorpresas</h2>
+        </header>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-num">01</span>
+            <h3>Diagnóstico</h3>
+            <p>Evaluamos tus metros cuadrados, orientación solar o la falla actual del equipo.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">02</span>
+            <h3>Cotización</h3>
+            <p>Te enviamos un presupuesto cerrado con materiales, mano de obra y plazos claros.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">03</span>
+            <h3>Instalación</h3>
+            <p>Ejecutamos el trabajo con orden, herramientas calibradas y pruebas de rendimiento.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">04</span>
+            <h3>Soporte</h3>
+            <p>Entregamos garantía escrita y te asesoramos en el uso eficiente de tu equipo.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 7. COBERTURA Y URGENCIAS -->
+    <section id="zonas" class="section section--tight">
+      <div class="container">
+        <div class="emergency-banner">
+          <div class="emergency-banner__content">
+            <span class="badge badge--light">Atención Local y Urgencias</span>
+            <h2>¿Tu equipo dejó de enfriar o calefaccionar en plena ola de calor o frío?</h2>
+            <p>Contamos con móvil de asistencia prioritaria en <strong>Maipú, Cerrillos, Pudahuel, Estación Central, Santiago Centro, Providencia, Las Condes, Ñuñoa</strong> y comunas cercanas.</p>
+            <div class="zone-tags">
+              <span>Lyon</span>
+              <span>Cillos</span>
+              <span>Pahuel</span>
+              <span>Sen</span>
+              <span>liolio</span>
+              <span>Nevi</span>
+              <span>Pio Nono</span>
+              <span>Parisa</span>
+            </div>
+          </div>
+          <div class="emergency-banner__cta">
+            <a href="#cotizar" class="btn btn--white">Pedir atención urgente</a>
+            <small>Verano e invierno · Lun a Sáb</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. TESTIMONIOS Y FAQ (Sin JS usando <details>) -->
+    <section id="faq" class="section section--soft">
+      <div class="container">
+        <div class="split-layout">
+          <!-- Testimonios -->
+          <div>
+            <header class="section-header section-header--left">
+              <span class="eyebrow">Clientes Felices</span>
+              <h2>Lo que dicen quienes confían en BrisaPro</h2>
+            </header>
+
+            <div class="testimonials-stack">
+              <blockquote class="testimonial-card">
+                <p>"Instalaron un Split de 12.000 BTU en mi departamento en Maipú. Llegaron puntuales, dejaron todo impecable y el equipo no se siente nada."</p>
+                <footer>
+                  <strong>Camila Rojas</strong> · Toulon
+                </footer>
+              </blockquote>
+              <blockquote class="testimonial-card">
+                <p>"Otros técnicos solo querían recargar gas. Ellos encontraron la fuga en una tuerca, la repararon y ahora el aire enfría como nuevo."</p>
+                <footer>
+                  <strong>Marcelo Fuentes</strong> · Lille
+                </footer>
+              </blockquote>
+              <blockquote class="testimonial-card">
+                <p>"La mantención preventiva cambió totalmente el olor del aire y bajó la cuenta de la luz en invierno usando el modo calor."</p>
+                <footer>
+                  <strong>Andrea Valenzuela</strong> · Lyon
+                </footer>
+              </blockquote>
+            </div>
+          </div>
+
+          <!-- Preguntas frecuentes -->
+          <div>
+            <header class="section-header section-header--left">
+              <span class="eyebrow">Dudas Frecuentes</span>
+              <h2>Preguntas clave antes de contratar</h2>
+            </header>
+
+            <div class="faq-list">
+              <details class="faq-item" open>
+                <summary>¿Cuánto demora una instalación estándar?</summary>
+                <p>Una instalación Split muro estándar toma entre 3 y 4 horas aproximadamente, incluyendo perforación, montaje, vacío de cañerías y pruebas de funcionamiento.</p>
+              </details>
+
+              <details class="faq-item">
+                <summary>¿Cada cuánto tiempo se recomienda hacer mantención?</summary>
+                <p>En uso residencial normal, idealmente 1 vez al año (antes de verano o invierno). En oficinas o locales con alto flujo, se recomienda cada 6 meses.</p>
+              </details>
+
+              <details class="faq-item">
+                <summary>¿Qué incluye el valor de la instalación?</summary>
+                <p>Incluye kit de cañerías de cobre (hasta 3 metros), soportes para unidad exterior, cableado de interconexión, bomba de vacío profesional y puesta en marcha.</p>
+              </details>
+
+              <details class="faq-item">
+                <summary>¿Trabajan solo con equipos nuevos o también instalan el que ya compré?</summary>
+                <p>Ambos. Podemos asesorarte para comprar el equipo adecuado o instalar profesionalmente el equipo que ya adquiriste en tienda.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FORMULARIO DE COTIZACIÓN -->
+    <section id="cotizar" class="section">
+      <div class="container">
+        <div class="quote-wrapper">
+          <div class="quote-info">
+            <span class="eyebrow">Cotización Rápida</span>
+            <h2>Recibe tu presupuesto sin compromiso</h2>
+            <p>Cuéntanos qué necesitas y te responderemos por WhatsApp o correo con la mejor opción técnica para tu espacio.</p>
+            <ul class="contact-list">
+              <li><strong>WhatsApp / Teléfono:</strong> +56 9 9999 8855</li>
+              <li><strong>Correo:</strong> contacto@brisaproclima.cl</li>
+              <li><strong>Horario:</strong> Lunes a Viernes 08:30 – 19:30 / Sábados 09:00 – 14:00</li>
+            </ul>
+          </div>
+
+          <form class="quote-form" action="#" method="post">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre completo *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. Javier Morales" required minlength="3">
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono / WhatsApp *</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+56 9 1234 5678" required pattern="[\d\s+\-]{8,15}">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="comuna">Comuna / Zona *</label>
+                <input type="text" id="comuna" name="comuna" placeholder="Ej.Toulon, Lille..." required>
+              </div>
+              <div class="form-group">
+                <label for="metros">Metros cuadrados (aprox.)</label>
+                <input type="number" id="metros" name="metros" placeholder="Ej. 24" min="5" max="500">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="servicio">Tipo de servicio *</label>
+              <select id="servicio" name="servicio" required>
+                <option value="" disabled selected>Selecciona una opción</option>
+                <option value="instalacion">Instalación Split / Multisplit</option>
+                <option value="mantencion">Mantención preventiva</option>
+                <option value="gas">Carga de gas / Revisión de fuga</option>
+                <option value="reparacion">Reparación y diagnóstico</option>
+                <option value="urgencia">Atención de urgencia</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Detalles adicionales</label>
+              <textarea id="mensaje" name="mensaje" rows="3" placeholder="Cuéntanos si ya tienes el equipo, el piso del edificio o qué falla presenta..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Solicitar cotización</button>
+            <p class="form-privacy">Tus datos se usan exclusivamente para coordinar tu visita o presupuesto.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#" class="logo logo--light">
+          <svg class="logo__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="currentColor" fill-opacity="0.18"/>
+            <path d="M16 6v20M6 16h20M8.93 8.93l14.14 14.14M23.07 8.93L8.93 23.07" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="16" cy="16" r="3" fill="currentColor"/>
+          </svg>
+          <span class="logo__text">Aire<strong>Acondicionado</strong></span>
+        </a>
+        <p class="footer__desc">Especialistas en instalación, mantención y reparación de aire acondicionado en la Región Metropolitana.</p>
+      </div>
+
+      <div>
+        <h4>Contacto</h4>
+        <ul class="footer__links">
+          <li>+56 9 9999 8855</li>
+          <li>contacto@brisaproclima.cl</li>
+          <li>Av. Lyon, lilio, Santiago</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Horarios</h4>
+        <ul class="footer__links">
+          <li>Lun – Vie: 08:30 a 19:30 hrs</li>
+          <li>Sábados: 09:00 a 14:00 hrs</li>
+          <li>Urgencias: Sujeto a disponibilidad</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Legal</h4>
+        <ul class="footer__links">
+          <li><a href="#">Términos y condiciones</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Garantía de servicios</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2026 AireAcondicionado Clima. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
